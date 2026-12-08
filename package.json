@@ -49,7 +49,7 @@
     "vite": "^5"
   },
   "peerDependencies": {
-    "solid-js": "^1",
+    "solid-js": "^1 || ^2",
     "vite": ">=4"
   }
 }
